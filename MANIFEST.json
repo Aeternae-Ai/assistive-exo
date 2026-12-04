@@ -1,0 +1,97 @@
+{
+  "release_id": "AET-EXO-001",
+  "date": "2026-12-04",
+  "package_type": "Illustrative concepts only; not validated or for human use",
+  "files": [
+    {
+      "path": "plates/care_exo_family_engineering_blueprint.png",
+      "title": "Family Overview",
+      "drawing_id": "CEX-FAMILY-GA-001",
+      "source_sha256": "199e91ddbac47bb9e834a6e082a2f4a4b191a4f27ce16dc0652381874259ed78",
+      "bytes": 3255117,
+      "sha256": "b7057d7adbfd58b3ef6de25afe189fbdec9f5119f61049100db2b06f2833c76a"
+    },
+    {
+      "path": "plates/care_s01_stride_exosuit_blueprint.png",
+      "title": "S01 Stride",
+      "drawing_id": "CEX-S01-STR-001",
+      "source_sha256": "6bbc1f8539521a87985f9d40c20bbd05bdd13e9ee31be6ee37976bccc8a44c5e",
+      "bytes": 2896803,
+      "sha256": "01319a89524aefa6d89e9a102c58fc2e8fd15ac4435115b11be86fd8905faba7"
+    },
+    {
+      "path": "plates/care_b02_balance_blueprint_sheet.png",
+      "title": "B02 Balance",
+      "drawing_id": "CEX-B02-GA-001",
+      "source_sha256": "ea3ca9561f412f07f8d8e42c07ce5c57b2e5d3555492de09898cb572f5aa2d5a",
+      "bytes": 3188161,
+      "sha256": "eaaebf767f16e8d0247ec04173da7e1554a64f40b8ac0bcb7b7a563a905d9edb"
+    },
+    {
+      "path": "plates/care_r03_reach_exosuit_blueprint.png",
+      "title": "R03 Reach",
+      "drawing_id": "CEX-R03-UB-001",
+      "source_sha256": "fb6c7b1762615f8b58e26e6612beafccd722a82a7688c8e9026e42a5f9b627f2",
+      "bytes": 2988103,
+      "sha256": "8b56b2f53ab6354bc5083912b6aaa65c552a96abdf948bfea83d106ec8544c78"
+    },
+    {
+      "path": "plates/care_f04_support_technical_blueprint.png",
+      "title": "F04 Support",
+      "drawing_id": "CEX-F04-GA-001",
+      "source_sha256": "dff7f7d9aeb3420cbfce4ed856ec5fe89b8892fef4cd3f7ca71c6841e1bb1192",
+      "bytes": 3246647,
+      "sha256": "f26992571f2bb05e2f5bdd35fa8f824b43a55aa5fca2154fd14d52c1da923dc0"
+    },
+    {
+      "path": "plates/care_exo_advanced_class_matrix_blueprint.png",
+      "title": "Advanced Class Matrix",
+      "drawing_id": "CEX-FAM-ACM-001",
+      "source_sha256": "cca1a42c3d68bce27062cd204ec4a026ac14f4868f37644275b24840b0d6f351",
+      "bytes": 3222642,
+      "sha256": "c6277d3469b1e5929008620d1384e806ceecb1b8d944df8605a1051e35fea26c"
+    },
+    {
+      "path": "plates/care_n05_neurobridge_blueprint.png",
+      "title": "N05 Neurobridge",
+      "drawing_id": "CEX-N05-NB-001",
+      "source_sha256": "e624491f2f4420db0a360bcfab8e4022a00b4d817f324448121372c7e4dff418",
+      "bytes": 3237306,
+      "sha256": "9de6c30199b4e51d01d066205fa15f7d7f1f436d9bd70d9f210cbca35e6954bc"
+    },
+    {
+      "path": "plates/care_p06_grow_pediatric_exosuit_blueprint.png",
+      "title": "P06 Grow",
+      "drawing_id": "CEX-FAM-P06-001",
+      "source_sha256": "b85be4108505c157bccfc78996af8128d198cd8f79074e56e293326f4450b936",
+      "bytes": 3254171,
+      "sha256": "e639758391cc52b77f49d189612951e64a1545e611799aee9b7dce426c4bb4ec"
+    },
+    {
+      "path": "plates/care_ctrl_a1_control_unit_blueprint.png",
+      "title": "CTRL-A1 Control Unit",
+      "drawing_id": "CEX-CTRL-A1-001",
+      "source_sha256": "5e54a6a7206a9c1320c0841302c6cad0dc3c95d59d51c12db85e23eecb1958e8",
+      "bytes": 3203636,
+      "sha256": "88ef7683a350f002fffa5c6dc197291f37dc0b2bbe23e6c83eb3d6572771ceee"
+    },
+    {
+      "path": "plates/care_bx1_biosignal_exosuit_blueprint.png",
+      "title": "BX1 Biosignal Interface",
+      "drawing_id": "CEX-BX1-SYS-001",
+      "source_sha256": "a03e03e6479fd3f345fa83d82bded9caec615079ee6cf250a2b7a7724a044a17",
+      "bytes": 3280269,
+      "sha256": "a64a285795d23094b016ddbf594b4d72571ba1a26aef1cf0974f471e27e74fc2"
+    },
+    {
+      "path": "AETERNAE-CARE-EXO-Family.pdf",
+      "bytes": 38435326,
+      "sha256": "dd474fcf0c3b5d114d249c467e6aa8962c337c4e4ab9511e116e8d75ed76cef6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2368,
+      "sha256": "cf59899334ce179d800235fda5aaefa882afae774154683e47d8be02fbfbcc6f"
+    }
+  ]
+}
